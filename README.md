@@ -2,7 +2,7 @@
 
 <img src="assets/icon.png" alt="HowdyGo" width="64" align="right" />
 
-[HowdyGo](https://www.howdygo.com) turns recordings of your product into interactive demos. The HowdyGo MCP server connects your HowdyGo account to AI assistants (Claude, ChatGPT, GitHub Copilot, Codex, Cursor and others) so they can find, set up, edit, publish, share, export and report on the demos in your library.
+[HowdyGo](https://www.howdygo.com) lets you record and set up interactive product demos for customer onboarding, training and enablement. The HowdyGo MCP server connects your HowdyGo account to AI assistants (Claude, ChatGPT, GitHub Copilot, Codex, Cursor and others) so they can record, find, set up, edit, publish, share, export and report on the demos in your library.
 
 - **Server URL:** `https://app.howdygo.com/api/mcp`
 - **Transport:** Streamable HTTP
