@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.howdygo/mcp",
+  "title": "HowdyGo",
+  "description": "Record and set up interactive product demos for customer onboarding, training and enablement.",
+  "version": "0.1.2",
+  "websiteUrl": "https://www.howdygo.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.howdygo.com/api/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/howdygo/mcp",
+    "source": "github"
+  }
+}
