@@ -19,7 +19,7 @@ This repository describes the hosted server and holds its client configuration. 
 - **Edit the recorded screens:** change text on the captured pages (brand names, figures, sample data), and hide or blur sensitive elements.
 - **Manage demos:** rename, duplicate, publish or unpublish a demo, and add, change or remove its viewer password.
 - **Share:** get a demo's share link (on your custom domain if you have one) or its website embed code, inline or as a pop-up, and play published demos inline in the conversation, including other companies' demos shared publicly without a password.
-- **Export:** export a demo as a GIF, WebM or MP4 file.
+- **Export:** export a demo as a GIF, WebM or MP4 file, or as a SCORM package for your learning management system (Pro plan and up).
 - **Analytics:** see how a guided demo performs, with its step-by-step funnel, or compare all your demos. Available on the Pro plan and up.
 - **Answer questions about HowdyGo** from its documentation.
 
@@ -48,7 +48,7 @@ Your assistant can only read and edit the demos you can access, with your HowdyG
 | `suggestVoiceover` | Add AI voiceovers to steps, with a spoken script for each |
 | `getShareLink`, `getEmbedCode` | Get the share link, or the inline or pop-up embed code |
 | `showDemo` | Play a published demo inline in the conversation: one of yours, or any demo shared publicly without a password |
-| `exportDemo`, `getExport` | Export a demo as a GIF, WebM or MP4 file, and get its download link |
+| `exportDemo`, `getExport` | Export a demo as a GIF, WebM or MP4 file or a SCORM package (1.2 or 2004), and get its download link |
 | `getDemoAnalytics`, `getLibraryAnalytics` | Analytics for one guided demo, with its step funnel, or for all of them (Pro plan and up) |
 | `searchDocs`, `getDocsPage` | Answer questions from the HowdyGo docs |
 
@@ -129,6 +129,7 @@ Add `https://app.howdygo.com/api/mcp` as a Streamable HTTP server and sign in wi
 - "Rewrite this demo for a sales audience."
 - "On the recorded screens, replace Acme with Globex."
 - "Export this demo as a GIF and give me the download link."
+- "Export this demo as a SCORM package for our LMS."
 - "Add a voiceover to this demo."
 - "Where do viewers drop off in my onboarding demo?"
 - "Give me the pop-up embed code for my newest demo."
